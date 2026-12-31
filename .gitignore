@@ -425,3 +425,6 @@ FodyWeavers.xsd
 *.sln.iml
 
 boost_1_88_0/
+
+# Claves locales
+.env
